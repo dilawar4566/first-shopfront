@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>First Shopfront | Websites for small businesses</title>
-<meta name="description" content="Simple, well-made websites and mobile apps for cafes, salons, clinics and trades. See a free sample before you decide.">
+<title>First Shopfront | Websites, apps and SEO for small businesses</title>
+<meta name="description" content="Websites, WordPress, Shopify, mobile apps, SEO, Google Ads and website fixes for small businesses. See a free sample before you decide.">
 <meta property="og:title" content="First Shopfront">
-<meta property="og:description" content="Websites for small businesses that don't have one yet. See a free sample first.">
+<meta property="og:description" content="Websites, online shops, mobile apps, SEO and Google Ads for small businesses. See a free sample first.">
 <meta name="theme-color" content="#16233f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316233f'/%3E%3Cpath d='M4 8h24v7a4 4 0 0 1-8 0 4 4 0 0 1-8 0 4 4 0 0 1-8 0z' fill='%23ffc93c'/%3E%3Cpath d='M7 21h9v7H7zM19 21h6v7h-6z' fill='%23fff'/%3E%3C/svg%3E">
 <script>
@@ -14,7 +14,7 @@
    Open the page with ?draft at the end of the address to list what is missing. */
 const details = {
   whatsapp: "923255654259", // digits only, with country code, e.g. "447700900123"
-  email: "",      // e.g. "hello@firstshopfront.com"
+  email: "dilawarabbas170@gmail.com", // e.g. "hello@firstshopfront.com"
   price: "",      // e.g. "from £300"
   yearly: "",     // e.g. "£60 a year"
   location: ""    // your city and country
@@ -74,6 +74,9 @@ section{padding:clamp(54px,8vw,104px) 0}
 .phone p{padding:12px 18px;border-bottom:1px solid #d8dfe6;display:flex;justify-content:space-between}
 .phone i{display:block;font-style:normal;font-weight:600;text-align:center;padding:13px;background:var(--a);color:var(--ink)}
 figcaption{margin-top:12px;font-size:16px}
+.services{list-style:none;padding:0;margin-top:36px;display:grid;grid-template-columns:1fr 1fr;column-gap:64px;border-top:3px solid var(--ink)}
+.services li{padding:20px 0;border-bottom:1px solid #c5d0da}.services p{margin-top:5px}
+.services li:first-child{grid-column:1/-1}.services li:first-child h3{font-size:clamp(24px,2.6vw,32px)}.services li:first-child p{max-width:40em}
 .soft{background:var(--soft)}.two{display:grid;grid-template-columns:1fr 1.25fr;gap:32px 72px;align-items:start}
 .ticks{list-style:none;padding:0}.ticks li{padding:17px 0;border-bottom:1px solid #c5d0da}.ticks li:first-child{padding-top:0}.ticks b{display:block;font-size:20px}
 .price{font-size:26px;font-weight:700;margin-top:20px;line-height:1.35}
@@ -83,7 +86,7 @@ ol li{counter-increment:s;border-top:5px solid var(--lamp);padding-top:16px}ol h
 .ways{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:26px}
 footer{background:var(--ink);color:#fff;border-top:1px solid #3a4a6b;padding:22px 0;font-size:15px}
 @media(max-width:820px){nav div a:not(:last-child){display:none}.pitch,.two{grid-template-columns:1fr}.street{display:block;padding:0 14px}.next{display:none}
- .samples,ol{grid-template-columns:1fr}.samples{max-width:340px;margin-inline:auto}.front{grid-template-columns:1fr 32%}.door span{padding:2px 7px}.kinds{gap:6px}.kinds span{padding:7px 11px}nav{gap:12px}}
+ .samples,ol,.services{grid-template-columns:1fr}.samples{max-width:340px;margin-inline:auto}.front{grid-template-columns:1fr 32%}.door span{padding:2px 7px}.kinds{gap:6px}.kinds span{padding:7px 11px}nav{gap:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -92,9 +95,9 @@ footer{background:var(--ink);color:#fff;border-top:1px solid #3a4a6b;padding:22p
 <header class="hero">
  <div class="wrap">
   <nav aria-label="Main"><a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#16233f"/><path d="M4 8h24v7a4 4 0 0 1-8 0 4 4 0 0 1-8 0 4 4 0 0 1-8 0z" fill="#ffc93c"/><path d="M7 21h9v7H7zM19 21h6v7h-6z" fill="#fff"/></svg>First Shopfront</a>
-  <div><a href="#samples">Samples</a><a href="#included">What you get</a><a href="#contact">Contact</a></div></nav>
+  <div><a href="#services">Services</a><a href="#samples">Samples</a><a href="#included">What you get</a><a href="#contact">Contact</a></div></nav>
   <div class="pitch" id="top">
-   <div><h1>Put your business name above the door, online.</h1><p class="lead">I make websites for small businesses that don't have one yet. See a free sample before you decide.</p></div>
+   <div><h1>Put your business name above the door, online.</h1><p class="lead">I build websites, online shops and mobile apps for small businesses, then help customers find them. See a free website sample before you decide.</p></div>
    <form onsubmit="return false"><label for="name">Your business name</label><input id="name" maxlength="32" autocomplete="organization" placeholder="Type it to change the sign">
     <fieldset><legend>What kind of business?</legend><div class="kinds">
      <label><input type="radio" name="kind" value="cafe" checked><span>Cafe</span></label><label><input type="radio" name="kind" value="hair"><span>Salon</span></label><label><input type="radio" name="kind" value="clinic"><span>Clinic</span></label><label><input type="radio" name="kind" value="trade"><span>Trade</span></label></div></fieldset></form>
@@ -112,16 +115,25 @@ footer{background:var(--ink);color:#fff;border-top:1px solid #3a4a6b;padding:22p
 </header>
 <main>
 <div class="wrap after"><a class="btn wa" href="#contact">Ask for a free sample</a><span>No payment and no obligation.</span></div>
-<section id="samples"><div class="wrap"><h2>What a small site can look like</h2><p class="lead">These are made-up businesses, designed to show the idea. Yours would use your own name, prices and photos.</p>
+<section id="services"><div class="wrap"><h2>What I can do for you</h2><ul class="services">
+ <li><h3>Websites of every type</h3><p>One-page sites, full business websites, booking sites, landing pages and online shops. New, or a redesign of the one you have.</p></li>
+ <li><h3>WordPress</h3><p>New sites, custom designs and changes to an existing site.</p></li>
+ <li><h3>Shopify</h3><p>Shop setup, design, products and payment settings.</p></li>
+ <li><h3>Mobile apps</h3><p>Apps for repeat orders, bookings or loyalty rewards.</p></li>
+ <li><h3>Bug fixes</h3><p>Broken pages, forms, layouts and slow loading, on a site you already have.</p></li>
+ <li><h3>SEO</h3><p>Clear pages and technical fixes that help Google understand your site and local customers find it.</p></li>
+ <li><h3>Google Ads</h3><p>Campaign setup and management. You set the budget and pay Google directly for the ads.</p></li>
+</ul></div></section>
+<section class="soft" id="samples"><div class="wrap"><h2>What a small site can look like</h2><p class="lead">These are made-up businesses, designed to show the idea. Yours would use your own name, prices and photos.</p>
  <div class="samples">
   <figure><div class="phone" style="--c:#8a3324;--a:#f2b45c"><header><b>Marlow Street Cafe</b>Breakfast, lunch and good coffee</header><p>Breakfast</p><p>Lunch</p><p>Cakes</p><p>Opening hours</p><i>Call to book a table</i></div><figcaption>Menu, opening hours and directions.</figcaption></figure>
   <figure><div class="phone" style="--c:#54365f;--a:#e9b4c4"><header><b>Fern &amp; Comb</b>Hair, done your way</header><p>Cut and style</p><p>Colour</p><p>Treatments</p><p>Our work</p><i>Book an appointment</i></div><figcaption>Services, photos and a booking link.</figcaption></figure>
   <figure><div class="phone" style="--c:#23406e;--a:#ffc93c"><header><b>Northway Plumbing</b>Repairs and new installations</header><p>Leaks and repairs</p><p>Boilers</p><p>Bathrooms</p><p>Areas covered</p><i>Ask for a quote</i></div><figcaption>Jobs, areas covered and a quote button.</figcaption></figure>
  </div></div></section>
-<section class="soft" id="included"><div class="wrap two"><div><h2>What you get</h2><p class="lead">Everything a customer needs to find you, trust you and contact you.</p><p class="price" id="price"></p></div>
- <ul class="ticks"><li><b>Made for phones first</b>Customers can read it and call you with one tap.</li><li><b>Your real information</b>Your services, prices, opening hours, photos and map.</li><li><b>Links to what you already use</b>Instagram, Facebook, Booksy, Treatwell, Deliveroo and others.</li><li><b>A web address in your name</b>You own it, even if we stop working together.</li><li><b>A mobile app, if you need one</b>For repeat orders, bookings or loyalty rewards. I'll tell you if a website is enough.</li></ul></div></section>
-<section><div class="wrap"><h2>How it works</h2><ol><li><h3>See a sample</h3><p>Tell me your business name and what you do. I'll make a free sample page.</p></li><li><h3>Tell me what to change</h3><p>Send your real details and photos. You get the full price before you decide.</p></li><li><h3>Go live</h3><p>You approve the finished site, then I put it online at your own address.</p></li></ol></div></section>
-<section class="end" id="contact"><div class="wrap"><h2>Would you like to see yours?</h2><p class="lead">I'm Dilawar, and I run First Shopfront. <span id="where"></span> You'll deal with me directly from the first message to the finished site.</p><div class="ways" id="ways"></div></div></section>
+<section id="included"><div class="wrap two"><div><h2>What you get with a website</h2><p class="lead">Everything a customer needs to find you, trust you and contact you.</p><p class="price" id="price"></p></div>
+ <ul class="ticks"><li><b>Made for phones first</b>Customers can read it and call you with one tap.</li><li><b>Your real information</b>Your services, prices, opening hours, photos and map.</li><li><b>Links to what you already use</b>Instagram, Facebook, Booksy, Treatwell, Deliveroo and others.</li><li><b>A web address in your name</b>You own it, even if we stop working together.</li></ul></div></section>
+<section class="soft"><div class="wrap"><h2>How a new website works</h2><ol><li><h3>See a sample</h3><p>Tell me your business name and what you do. I'll make a free sample page.</p></li><li><h3>Tell me what to change</h3><p>Send your real details and photos. You get the full price before you decide.</p></li><li><h3>Go live</h3><p>You approve the finished site, then I put it online at your own address.</p></li></ol></div></section>
+<section class="end" id="contact"><div class="wrap"><h2>Tell me what you need</h2><p class="lead">I'm Dilawar, and I run First Shopfront. <span id="where"></span> You'll deal with me directly from the first message to the finished work.</p><div class="ways" id="ways"></div></div></section>
 </main>
 <footer><div class="wrap">First Shopfront. This page uses no cookies or tracking.</div></footer>
 <script>
@@ -136,8 +148,8 @@ function update() {
   sign.style.setProperty("--fit", Math.min(1, 15 / sign.textContent.length).toFixed(2) < .62 ? .62 : Math.min(1, 15 / sign.textContent.length));
   shop.dataset.kind = kind;
   shop.style.setProperty("--paint", p); shop.style.setProperty("--trim", t); shop.style.setProperty("--lit", l);
-  const text = `Hi Dilawar, ${name ? `my business is ${name}. ` : ""}Could I see a free sample website?`;
-  document.querySelectorAll(".wa").forEach(a => { if (phone) a.href = `https://wa.me/${phone}?text=${encodeURIComponent(text)}` });
+  const hello = `Hi Dilawar, ${name ? `my business is ${name}. ` : ""}`;
+  document.querySelectorAll(".wa").forEach(a => { if (phone) a.href = `https://wa.me/${phone}?text=${encodeURIComponent(hello + (a.closest("#ways") ? "I'd like to ask about your services." : "Could I see a free sample website?"))}` });
 }
 if (details.price) $("#price").textContent = `Websites ${details.price}` + (details.yearly ? `, then ${details.yearly}` : "");
 else $("#price").textContent = "You get the full price before you decide.";
