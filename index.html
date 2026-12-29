@@ -15,8 +15,9 @@
 const details = {
   whatsapp: "923255654259", // digits only, with country code, e.g. "447700900123"
   email: "dilawarproservices@gmail.com", // e.g. "hello@firstshopfront.com"
-  price: "",      // e.g. "from £300"
-  yearly: "",     // e.g. "£60 a year"
+  price: "from £199",      // e.g. "from £300"
+  yearly: "£200 a year",     // e.g. "£60 a year"
+  instagram: "firstshopfront", // username only, without @
   location: ""    // your city and country
 };
 </script>
@@ -79,7 +80,7 @@ figcaption{margin-top:12px;font-size:16px}
 .services li:first-child{grid-column:1/-1}.services li:first-child h3{font-size:clamp(24px,2.6vw,32px)}.services li:first-child p{max-width:40em}
 .soft{background:var(--soft)}.two{display:grid;grid-template-columns:1fr 1.25fr;gap:32px 72px;align-items:start}
 .ticks{list-style:none;padding:0}.ticks li{padding:17px 0;border-bottom:1px solid #c5d0da}.ticks li:first-child{padding-top:0}.ticks b{display:block;font-size:20px}
-.price{font-size:26px;font-weight:700;margin-top:20px;line-height:1.35}
+.price{font-size:26px;text-wrap:balance;font-weight:700;margin-top:20px;line-height:1.35}
 ol{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:36px}
 ol li{counter-increment:s;border-top:5px solid var(--lamp);padding-top:16px}ol h3::before{content:counter(s) ". "}ol p{margin-top:8px}
 .end{background:var(--ink);color:#fff}.end .btn{background:var(--lamp);color:var(--ink)}.end .btn:hover{background:#ffd970}
@@ -156,6 +157,7 @@ else $("#price").textContent = "You get the full price before you decide.";
 if (details.location) $("#where").textContent = `I'm based in ${details.location} and work with clients online.`;
 if (phone) $("#ways").append(el("a", "Message me on WhatsApp", "btn wa"));
 if (details.email) { const a = el("a", details.email); a.href = "mailto:" + details.email; $("#ways").append(a) }
+if (details.instagram) { const a = el("a", "Instagram: @" + details.instagram); a.href = `https://www.instagram.com/${details.instagram}/`; $("#ways").append(a) }
 if (!phone && !details.email) $("#ways").append(el("p", "To ask for your free sample, reply to the message where you got this link and tell me your business name."));
 if (missing.length && location.search.includes("draft")) { $("#draft").hidden = false; $("#draft").textContent = "Still missing: " + missing.join(", ") }
 document.querySelector("form").addEventListener("input", update); update();
